@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Generated project data
+videos/*
+audio/*
+transcripts/*
+summaries/*
+topics/*
+
+# Keep folder structure
+!videos/.gitkeep
+!audio/.gitkeep
+!transcripts/.gitkeep
+!summaries/.gitkeep
+!topics/.gitkeep
+
+# Model and cache files
+.cache/
+.cache_huggingface/
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

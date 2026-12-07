@@ -1,0 +1,8 @@
+openai-whisper
+transformers<5
+streamlit
+moviepy
+torch
+pandas
+numpy
+yake
